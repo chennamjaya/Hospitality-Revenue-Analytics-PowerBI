@@ -38,14 +38,14 @@ The dashboard provides insights into revenue, room pricing, occupancy, booking p
 
 The dashboard focuses on the following metrics:
 
-KPI - Description 
-
-Revenue - Total revenue generated from hotel bookings 
-DSRN - Daily Sellable Room Nights 
-RevPAR - Revenue Per Available Room 
-ADR - Average Daily Rate 
-Occupancy % - Percentage of available rooms occupied 
-Realisation % - Percentage of booking revenue successfully realised 
+| KPI | Description |
+|---|---|
+| Revenue | Total revenue generated from hotel bookings |
+| DSRN | Daily Sellable Room Nights |
+| RevPAR | Revenue Per Available Room |
+| ADR | Average Daily Rate |
+| Occupancy % | Percentage of available rooms occupied |
+| Realisation % | Percentage of booking revenue successfully realised |
 
 ## Dashboard Insights & Visualisations
 
